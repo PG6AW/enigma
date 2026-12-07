@@ -26,3 +26,5 @@ def key_gen():
             keytionary=key_gen()
             break
     return str(keytionary)
+
+print(key_gen()) #run and export a full key
