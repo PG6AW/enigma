@@ -171,5 +171,5 @@ def multi_layer_crypt(ask_=input("Enter 'e' for ENCRYPT or 'd' for DECRYPT: ").l
     print()
     return digest
 
-multi_layer_crypt() #run and enjoy
+print(multi_layer_crypt()) #run and enjoy
 # Just make sure to export the auto-guide string in case you use the decoy!
