@@ -57,4 +57,4 @@ def enigmator(ask_=input("Enter 'e' for ENCRYPT or 'd' for DECRYPT: ")):
             digest+=keyz_[i]
     return digest
 
-enigmator() #run
+print(enigmator()) #run
